@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+ 
+# Virtual environments (do NOT upload your venv)
+venv/
+.venv/
+env/
+ 
+# Build output
+build/
+dist/
+*.spec
+ 
+# IDE
+.vscode/
+.idea/
+ 
+# Secrets and user data (never upload keys or encrypted files)
+*.pem
+*.key
+*.qcr
+*.qch
+*.sig
+*.part
+*.rot
+.quickcrypto/
+logs/*.log
+*.db
+ 
+# Windows
+Thumbs.db
+Desktop.ini
+ 
