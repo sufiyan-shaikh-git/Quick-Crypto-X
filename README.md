@@ -15,7 +15,7 @@ Quick Crypto X lets anyone protect files, folders and messages with modern crypt
 ![Keys](docs/screenshots/keys.png)
 ![Activity](docs/screenshots/activity.png)
  
-(Add your own screenshots in `docs/screenshots/`.)
+
  
 ## Features
  
